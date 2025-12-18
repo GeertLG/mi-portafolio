@@ -1,0 +1,91 @@
+{
+  "HomePage": {
+    "title": "Portfolio",
+    "welcome": "Welcome to my portfolio"
+  },
+  "Hero": {
+    "greeting": "Hi, I'm",
+    "role": "Frontend & Mobile Developer",
+    "description": "I design and develop clean, functional, and scalable interfaces. Focused on frontend and mobile development, I enjoy building digital products that solve real-world problems through good UX and clean code.",
+    "btn_projects": "View projects",
+    "btn_contact": "Let’s work together"
+  },
+  "About": {
+    "section_title": "About",
+    "title": "About me",
+    "description_1": "I’m a Software Engineering student with a strong interest in frontend and mobile development. I focus on building clean, intuitive, and high-performance interfaces while following good development practices and prioritizing user experience.",
+    "description_2": "I’ve worked on web applications, mobile apps, and projects involving real API integrations, which has helped me strengthen my problem-solving skills, code structure, and practical development approach.",
+    "description_3": "I’m currently looking for internship or junior opportunities where I can contribute real value while continuing to grow and learn from experienced development teams.",
+    "education": "Software Engineering BIS - Universidad Politecnica de Durango — In progress (9th quarter)",
+    "certifications_title": "Certifications",
+    "certifications": [
+      {
+        "name": "English Certification Score B1",
+        "issuer": "iTEP",
+        "year": "2025"
+      },
+      {
+        "name": "AWS Academy Machine Learning Foundations",
+        "issuer": "Amazon Web Services",
+        "year": "2025"
+      },
+      {
+        "name": "Certified Ethical Hacker (CEH)",
+        "issuer": "Cisco",
+        "year": "2024"
+      },
+      {
+        "name": "Cybersecurity Analyst Career Path",
+        "issuer": "Cisco",
+        "year": "2024"
+      }
+    ],
+    "learning_title": "Continuous Learning",
+    "learning": [
+      {
+        "name": "React - The Complete Guide 2025 (incl. Next.js, Redux)",
+        "platform": "Udemy",
+        "status": "In progress (10%)",
+        "focus": [
+          "React",
+          "Next.js",
+          "Redux",
+          "Best practices"
+        ]
+      }
+    ]
+  },
+  "Skills": {
+    "title": "Skills",
+    "subtitle": "Tech stack",
+    "categories": {
+      "frontend": "Frontend & UI",
+      "mobile": "Mobile Development",
+      "backend": "Backend & APIs",
+      "tools": "Tools & DevOps"
+    }
+  },
+  "Projects": {
+    "title": "Portfolio",
+    "subtitle": "Featured projects",
+    "btn_demo": "Live demo",
+    "btn_code": "Source code",
+    "descriptions": {
+      "project1": "Automated system for barber shops handling appointments via WhatsApp. Uses Webhooks for real-time responses and bridges a local SQL database with the cloud via secure tunneling.",
+      "project2": "Native application developed with Expo Go. Focused on fluid User Experience (UX), intuitive navigation, and reusable components for scalability on iOS and Android.",
+      "project3": "Personal portfolio website built with Next.js, internationalization (i18n), fluid animations with Framer Motion and a scalable architecture."
+    }
+  },
+  "Contact": {
+    "title": "Contact",
+    "subtitle": "Have a project in mind?",
+    "description": "I am open to internships, professional residencies, or freelance projects. Let’s build something together.",
+    "form_name": "Name",
+    "form_email": "Email",
+    "form_message": "Message",
+    "form_btn": "Send message"
+  },
+  "Footer": {
+    "rights": "All rights reserved."
+  }
+}

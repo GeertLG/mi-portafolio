@@ -1,0 +1,91 @@
+{
+  "HomePage": {
+    "title": "Portafolio",
+    "welcome": "Bienvenido a mi portafolio"
+  },
+  "Hero": {
+    "greeting": "Hola, soy",
+    "role": "Frontend & Mobile Developer",
+    "description": "Diseño y desarrollo interfaces limpias, funcionales y escalables. Centrado en el desarrollo frontend y móvil, disfruto creando productos digitales que resuelven problemas del mundo real a través de una buena experiencia de usuario y un código limpio.",
+    "btn_projects": "Ver proyectos",
+    "btn_contact": "Trabajemos juntos"
+  },
+  "About": {
+    "section_title": "Sobre mí",
+    "title": "Acerca de mí",
+    "description_1": "Soy estudiante de Ingeniería de Software con un fuerte interés en el desarrollo frontend y móvil. Me enfoco en crear interfaces limpias, intuitivas y de alto rendimiento, siguiendo buenas prácticas de desarrollo y priorizando la experiencia del usuario.",
+    "description_2": "He trabajado en aplicaciones web, aplicaciones móviles y proyectos con integraciones reales de APIs, lo que me ha permitido fortalecer mis habilidades de resolución de problemas, estructura de código y enfoque práctico de desarrollo.",
+    "description_3": "Actualmente busco oportunidades de prácticas profesionales o roles junior donde pueda aportar valor real mientras continúo aprendiendo y creciendo junto a equipos de desarrollo con experiencia.",
+    "education": "Ingeniería de Software BIS - Universidad Politecnica de Durango — En curso (9º Cuatrimestre)",
+    "certifications_title": "Certificaciones",
+    "certifications": [
+      {
+        "name": "Certificación de Inglés Nivel B1",
+        "issuer": "iTEP",
+        "year": "2025"
+      },
+      {
+        "name": "AWS Academy Machine Learning Foundations",
+        "issuer": "Amazon Web Services",
+        "year": "2025"
+      },
+      {
+        "name": "Certified Ethical Hacker (CEH)",
+        "issuer": "Cisco",
+        "year": "2024"
+      },
+      {
+        "name": "Cybersecurity Analyst Career Path",
+        "issuer": "Cisco",
+        "year": "2024"
+      }
+    ],
+    "learning_title": "Aprendizaje continuo",
+    "learning": [
+      {
+        "name": "React - The Complete Guide 2025 (incl. Next.js, Redux)",
+        "platform": "Udemy",
+        "status": "En progreso (10%)",
+        "focus": [
+          "React",
+          "Next.js",
+          "Redux",
+          "Buenas prácticas"
+        ]
+      }
+    ]
+  },
+  "Skills": {
+    "title": "Habilidades",
+    "subtitle": "Stack tecnológico",
+    "categories": {
+      "frontend": "Frontend & UI",
+      "mobile": "Desarrollo Móvil",
+      "backend": "Backend & APIs",
+      "tools": "Herramientas & DevOps"
+    }
+  },
+  "Projects": {
+    "title": "Portafolio",
+    "subtitle": "Proyectos destacados",
+    "btn_demo": "Ver demo",
+    "btn_code": "Código",
+    "descriptions": {
+      "project1": "Sistema automatizado para barberías que gestiona citas a través de WhatsApp. Utiliza Webhooks para respuestas en tiempo real y conecta una base de datos local SQL con la nube mediante túneles seguros.",
+      "project2": "Aplicación nativa desarrollada con Expo Go. Enfocada en la experiencia de usuario (UX) fluida, navegación intuitiva y componentes reutilizables para escalabilidad en iOS y Android.",
+      "project3": "Portafolio web personal desarrollado con Next.js, internacionalización (i18n), animaciones fluidas con Framer Motion y una arquitectura escalable."
+    }
+  },
+  "Contact": {
+    "title": "Contacto",
+    "subtitle": "¿Tienes un proyecto en mente?",
+    "description": "Estoy disponible para prácticas profesionales, residencias o proyectos freelance. Me encantaría colaborar contigo.",
+    "form_name": "Nombre",
+    "form_email": "Correo electrónico",
+    "form_message": "Mensaje",
+    "form_btn": "Enviar mensaje"
+  },
+  "Footer": {
+    "rights": "Todos los derechos reservados."
+  }
+}
