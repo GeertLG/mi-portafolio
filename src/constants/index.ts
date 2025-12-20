@@ -53,7 +53,7 @@ export const PROJECTS_DATA = [
     tags: ["Node.js", "Meta Cloud API", "MySQL (XAMPP)", "Ngrok", "Webhooks"],
     links: {
       demo: null,
-      github: "https://github.com/tuusuario/mobile-app",
+      github: "https://github.com/GeertLG/barberbot-durango",
     },
   },
   {
@@ -72,8 +72,8 @@ export const PROJECTS_DATA = [
     image: "/images/projects/portfolio.png",
     tags: ["Next.js 14", "TypeScript", "Tailwind CSS", "Next-Intl", "Framer Motion"],
     links: {
-      demo: "https://tu-dominio.vercel.app",
-      github: "https://github.com/tuusuario/portfolio",
+      demo: "https://edgar-lomas-portfolio.vercel.app/es",
+      github: "https://github.com/GeertLG/mi-portafolio",
     },
   },
 ];
