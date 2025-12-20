@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Professional Portfolio | Next.js 15 & Tailwind CSS
 
-## Getting Started
+Este es mi portafolio profesional, diseñado para mostrar mis habilidades como Desarrollador Full Stack y mis proyectos más destacados. La aplicación es totalmente responsiva y cuenta con soporte multi-idioma.
 
-First, run the development server:
+## 🔗 Enlaces
+- **Demo en vivo:** [Tu-Enlace-de-Vercel.vercel.app]
+- **LinkedIn:** [Tu-Link-de-LinkedIn]
 
+## 🛠️ Stack Tecnológico
+* **Framework:** Next.js 15 (App Router)/layout.tsx]
+* **Lenguaje:** TypeScript
+* **Estilos:** Tailwind CSS v4
+* **Internacionalización:** Next-intl (Inglés/Español)
+* **Animaciones:** Framer Motion
+* **Iconos:** Lucide React
+* **Despliegue:** Vercel
+
+## ✨ Características Principales
+* **Internacionalización (i18n):** Soporte completo para Inglés y Español detectando la preferencia del usuario.
+* **Diseño Moderno:** Interfaz oscura (Dark Mode) con una estética limpia y profesional.
+* **Secciones Dinámicas:** * **Hero:** Presentación con animaciones de entrada.
+    * **Skills:** Categorización de stack tecnológico (Frontend, Backend, Mobile, Tools).
+    * **Projects:** Galería de proyectos con enlaces directos a código y demos.
+    * **Contact:** Formulario funcional integrado con **Formspree** para recibir mensajes directamente.
+
+## 📂 Estructura del Proyecto
+El proyecto sigue una arquitectura de carpetas organizada por responsabilidades:
+- `src/app/[locale]`: Contiene las páginas y el layout principal bajo el sistema de rutas de idiomas.
+- `src/components`: Dividido en `ui` (elementos pequeños), `layout` (componentes globales) y `sections` (bloques de la página).
+- `src/messages`: Archivos JSON con las traducciones de toda la web.
+- `src/constants`: Datos estáticos para facilitar el mantenimiento de proyectos y habilidades.
+
+## ⚙️ Instalación Local
+
+1. Clona el repositorio:
+   ```bash
+   git clone [https://github.com/tu-usuario/mi-portafolio.git](https://github.com/GeertLG/mi-portafolio.git)
+   ```
+2. Instala las dependencias:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+   npm install
+   ```
+3. Inicia el servidor de desarrollo:
+ ```bash
+   npm run dev
+   ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📝 Licencia
+Este proyecto está bajo la Licencia MIT.
