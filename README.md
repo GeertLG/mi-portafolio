@@ -3,8 +3,8 @@
 Este es mi portafolio profesional, diseñado para mostrar mis habilidades como Desarrollador Full Stack y mis proyectos más destacados. La aplicación es totalmente responsiva y cuenta con soporte multi-idioma.
 
 ## 🔗 Enlaces
-- **Demo en vivo:** [Tu-Enlace-de-Vercel.vercel.app]
-- **LinkedIn:** [Tu-Link-de-LinkedIn]
+- **Demo en vivo:** [https://edgar-lomas-portfolio.vercel.app/es]
+- **LinkedIn:** [www.linkedin.com/in/edgar-lomas-g]
 
 ## 🛠️ Stack Tecnológico
 * **Framework:** Next.js 15 (App Router)/layout.tsx]
