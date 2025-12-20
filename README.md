@@ -3,11 +3,11 @@
 Este es mi portafolio profesional, diseñado para mostrar mis habilidades como Desarrollador Full Stack y mis proyectos más destacados. La aplicación es totalmente responsiva y cuenta con soporte multi-idioma.
 
 ## 🔗 Enlaces
-- **Demo en vivo:** [https://edgar-lomas-portfolio.vercel.app/es]
-- **LinkedIn:** [www.linkedin.com/in/edgar-lomas-g]
+- **Demo en vivo:** https://edgar-lomas-portfolio.vercel.app/es
+- **LinkedIn:** www.linkedin.com/in/edgar-lomas-g
 
 ## 🛠️ Stack Tecnológico
-* **Framework:** Next.js 15 (App Router)/layout.tsx]
+* **Framework:** Next.js 15 (App Router)/layout.tsx
 * **Lenguaje:** TypeScript
 * **Estilos:** Tailwind CSS v4
 * **Internacionalización:** Next-intl (Inglés/Español)
@@ -34,14 +34,14 @@ El proyecto sigue una arquitectura de carpetas organizada por responsabilidades:
 
 1. Clona el repositorio:
    ```bash
-   git clone [https://github.com/tu-usuario/mi-portafolio.git](https://github.com/GeertLG/mi-portafolio.git)
+   git clone https://github.com/GeertLG/mi-portafolio.git
    ```
 2. Instala las dependencias:
-```bash
+   ```bash
    npm install
    ```
 3. Inicia el servidor de desarrollo:
- ```bash
+   ```bash
    npm run dev
    ```
 
